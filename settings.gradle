@@ -8,3 +8,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "find-ducky"
 include ":app"
+include ":spycam-finder"

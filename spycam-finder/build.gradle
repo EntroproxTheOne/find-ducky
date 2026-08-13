@@ -1,0 +1,24 @@
+apply plugin: "com.android.application"
+
+android {
+    namespace "com.spycamfinder"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.spycamfinder"
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName "0.1.0"
+
+        testInstrumentationRunner "android.test.InstrumentationTestRunner"
+    }
+
+    testOptions {
+        unitTests.includeAndroidResources = false
+    }
+}
+
+dependencies {
+    testImplementation "junit:junit:4.13.2"
+}
